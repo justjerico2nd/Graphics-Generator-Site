@@ -1,0 +1,1 @@
+import React from 'react'; import { SessionContext } from '../contexts/SessionContext'; export const SessionProvider = ({ children }) => <SessionContext.Provider value={{}}>{children}</SessionContext.Provider>;

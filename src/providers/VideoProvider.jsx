@@ -1,0 +1,1 @@
+import React from 'react'; import { VideoContext } from '../contexts/VideoContext'; export const VideoProvider = ({ children }) => <VideoContext.Provider value={{}}>{children}</VideoContext.Provider>;

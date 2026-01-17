@@ -1,0 +1,1 @@
+import React from 'react'; import { SubscriptionContext } from '../contexts/SubscriptionContext'; export const SubscriptionProvider = ({ children }) => <SubscriptionContext.Provider value={{}}>{children}</SubscriptionContext.Provider>;

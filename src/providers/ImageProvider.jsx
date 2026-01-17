@@ -1,0 +1,1 @@
+import React from 'react'; import { ImageContext } from '../contexts/ImageContext'; export const ImageProvider = ({ children }) => <ImageContext.Provider value={{}}>{children}</ImageContext.Provider>;

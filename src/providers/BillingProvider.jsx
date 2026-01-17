@@ -1,0 +1,1 @@
+import React from 'react'; import { BillingContext } from '../contexts/BillingContext'; export const BillingProvider = ({ children }) => <BillingContext.Provider value={{}}>{children}</BillingContext.Provider>;
